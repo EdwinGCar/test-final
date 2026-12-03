@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  background-image: url("theater.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.background {
+  position: relative;
+  width: 900px;
+  height: 600px;
+  margin: 70px auto 0 auto;
+  background-color: lightblue;
+  overflow: hidden;
+}
+
+.curtain {
+  position: absolute;
+  top: 0;
+  width: 450px;
+  height: 600px;
+  background-color: darkred;
+  z-index: 2;
+}
+
+.left {
+  left: 0;
+  animation: open-left 1.2s ease-in-out 0.3s forwards;
+}
+
+.right {
+  right: 0;
+  animation: open-right 1.2s ease-in-out 0.3s forwards;
+}
+
+.closing .left {
+  animation: close-left 0.6s ease-in-out forwards;
+}
+
+.closing .right {
+  animation: close-right 0.6s ease-in-out forwards;
+}
+
+@keyframes open-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+@keyframes open-right {
+  from { transform: translateX(0); }
+  to   { transform: translateX(100%); }
+}
+
+@keyframes close-left {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes close-right {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+.arrow {
+  position: absolute;
+  top: 275px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: lightgrey;
+  color: black;
+  font-size: 30px;
+  text-align: center;
+  line-height: 60px;
+  text-decoration: none;
+}
+
+.left-arrow {
+  left: 10px;
+}
+
+.right-arrow {
+  right: 10px;
+}
+
+.red-button {
+  position: absolute;
+  left: 405px;
+  bottom: 48px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: 13px;
+  padding: 30px 10px;
+  box-sizing: border-box;
+}
+
+.close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: black;
+  text-decoration: none;
+}
+
+.timeline {
+  display: none;
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  width: 90%;
+  height: 90%;
+  background-color: white;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.timeline:target {
+  display: block;
+}
+
+.poster-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 300px;
+  max-height: 250px;
+  height: auto;
+}
+
+.poster {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.poster-info {
+  max-width: 250px;
+  padding: 10px;
+}
