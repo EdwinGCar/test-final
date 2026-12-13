@@ -1,24 +1,61 @@
 body {
   margin: 0;
-  background-image: url("theater.jpg");
+  min-height: 768px;
+  background-image: url("MovieBackground.jpg");
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
 }
 
 .background {
   position: relative;
-  width: 900px;
-  height: 600px;
-  margin: 70px auto 0 auto;
+  width: 1155px;
+  height: 630px;
+  margin: 55px auto 0 auto;
   background-color: lightblue;
-  overflow: hidden;
+  overflow: clip;
+  border-radius: 3px;
+}
+
+.bg-figure {
+  position: absolute;
+  right: -700px;
+  bottom: -820px;
+  height: 1450px;
+  opacity: 0.55;
+}
+
+.bg-figure2 {
+  position: absolute;
+  right: -220px;
+  bottom: 0px;
+  height: 450px;
+  opacity: 0.55;
+}
+
+.bg-figure3 {
+  position: absolute;
+  right: -50px;
+  bottom: -100px;
+  height: 750px;
+  opacity: 0.55;
+}
+
+.FranchiseDescription {
+padding-right: 450px;
+padding-left: 10px;
+}
+
+.FranchiseTitle {
+padding-left: 10px;
+
 }
 
 .curtain {
   position: absolute;
   top: 0;
-  width: 450px;
-  height: 600px;
+  width: 577.5px;
+  height: 630px;
   background-color: darkred;
   z-index: 2;
 }
@@ -95,7 +132,7 @@ body {
   text-decoration: none;
   text-align: center;
   font-size: 13px;
-  padding: 30px 10px;
+  padding: 40px 10px;
   box-sizing: border-box;
 }
 
@@ -117,6 +154,7 @@ body {
   background-color: white;
   padding: 16px;
   box-sizing: border-box;
+  border-radius: 6px;
 }
 
 .timeline:target {
@@ -128,7 +166,7 @@ body {
   margin-left: auto;
   margin-right: auto;
   max-width: 300px;
-  max-height: 250px;
+  max-height: 350px;
   height: auto;
 }
 
@@ -140,6 +178,7 @@ body {
 }
 
 .poster-info {
-  max-width: 250px;
+  max-width: 290px;
   padding: 10px;
 }
+
